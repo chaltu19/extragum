@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FLOATING CONTEXT MENU (long-press the photo) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_change_photo"
+        android:title="@string/ctx_change" />
+    <item
+        android:id="@+id/action_remove_photo"
+        android:title="@string/ctx_remove" />
+</menu>

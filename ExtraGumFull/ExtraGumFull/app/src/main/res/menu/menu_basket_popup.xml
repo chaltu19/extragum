@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- POPUP MENU (opens from the three-dot button) -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_add_twice"
+        android:title="@string/popup_double" />
+    <item
+        android:id="@+id/action_clear_basket"
+        android:title="@string/popup_clear" />
+</menu>

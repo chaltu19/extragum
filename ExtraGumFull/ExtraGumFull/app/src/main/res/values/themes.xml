@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- This theme has the normal Action Bar, which shows our Options Menu -->
+    <style name="Theme.ExtraGum" parent="Theme.Material3.Light">
+        <item name="colorPrimary">@color/gum_pink</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/gum_pink_light</item>
+    </style>
+</resources>

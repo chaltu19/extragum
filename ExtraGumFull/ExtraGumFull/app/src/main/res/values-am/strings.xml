@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ኤክስትራ ማስቲካ</string>
+
+    <!-- Menus -->
+    <string name="menu_language">English</string>
+    <string name="menu_about">ስለ መተግበሪያው</string>
+    <string name="ctx_change">ፎቶ ቀይር</string>
+    <string name="ctx_remove">ፎቶ አስወግድ</string>
+    <string name="popup_double">ጣዕሙን ሁለት ጊዜ ጨምር</string>
+    <string name="popup_clear">ቅርጫቱን አጽዳ</string>
+    <string name="cab_title">%1$d ተመርጠዋል</string>
+    <string name="cab_delete">ሰርዝ</string>
+
+    <!-- Form -->
+    <string name="label_photo">የማስቲካ መጠቅለያ ፎቶ</string>
+    <string name="btn_pick_old">ፎቶ ምረጥ (የድሮው መንገድ)</string>
+    <string name="btn_pick_new">ፎቶ ምረጥ (አዲሱ መንገድ)</string>
+    <string name="hint_name">ሙሉ ስም</string>
+    <string name="hint_phone">ስልክ ቁጥር</string>
+    <string name="label_flavor">የማስቲካ ጣዕም</string>
+    <string name="label_pack">የፓኬት መጠን</string>
+    <string name="pack_5">5 ቁርጥራጭ</string>
+    <string name="pack_10">10 ቁርጥራጭ</string>
+    <string name="pack_20">20 ቁርጥራጭ</string>
+    <string name="label_extras">ተጨማሪዎች</string>
+    <string name="extra_sugar_free">ስኳር የሌለው</string>
+    <string name="extra_strong">ተጨማሪ ጠንካራ</string>
+    <string name="extra_gift">የስጦታ መጠቅለያ</string>
+    <string name="label_delivery">ቤት ድረስ ማድረስ</string>
+    <string name="btn_date">የማድረሻ ቀን ምረጥ</string>
+    <string name="date_none">ቀን አልተመረጠም</string>
+    <string name="date_chosen">የማድረሻ ቀን፦ %1$s</string>
+    <string name="hint_notes">ማስታወሻ</string>
+    <string name="label_basket">የትዕዛዝ ቅርጫት</string>
+    <string name="btn_add">ጣዕሙን ወደ ቅርጫት ጨምር</string>
+    <string name="basket_empty">ቅርጫቱ ባዶ ነው</string>
+    <string name="basket_hint">ለመምረጥና ለመሰረዝ ንጥሉን ተጭነው ይያዙ</string>
+    <string name="btn_submit">ትዕዛዝ አስገባ</string>
+    <string name="msg_name_required">እባክዎ ስምዎን ያስገቡ</string>
+    <string name="toast_added">%1$s ወደ ቅርጫት ተጨምሯል</string>
+    <string name="about_title">ስለ ኤክስትራ ማስቲካ</string>
+    <string name="about_msg">ልዩ የማስቲካ ትዕዛዝ የሚያዘጋጁበት የማስቲካ መሸጫ መተግበሪያ። ለMAD የግል ስራ።</string>
+    <string name="btn_ok">እሺ</string>
+
+    <string-array name="flavors">
+        <item>ሚንት</item>
+        <item>እንጆሪ</item>
+        <item>ሐብሐብ</item>
+        <item>ቡብል ጉም</item>
+        <item>ቡና</item>
+        <item>ቀረፋ</item>
+    </string-array>
+
+    <!-- Summary screen -->
+    <string name="summary_title">የትዕዛዝ ማጠቃለያ</string>
+    <string name="summary_name">ስም፦ %1$s</string>
+    <string name="summary_phone">ስልክ፦ %1$s</string>
+    <string name="summary_flavor">ጣዕም፦ %1$s</string>
+    <string name="summary_pack">የፓኬት መጠን፦ %1$d ቁርጥራጭ</string>
+    <string name="summary_extras">ተጨማሪዎች፦ %1$s</string>
+    <string name="summary_delivery">ቤት ድረስ ማድረስ፦ %1$s</string>
+    <string name="summary_date">የማድረሻ ቀን፦ %1$s</string>
+    <string name="summary_notes">ማስታወሻ፦ %1$s</string>
+    <string name="summary_basket">የትዕዛዝ ቅርጫት፦</string>
+    <string name="summary_no_photo">ፎቶ አልተመረጠም</string>
+    <string name="value_yes">አዎ</string>
+    <string name="value_no">አይ</string>
+    <string name="value_none">ምንም</string>
+    <string name="btn_back">ወደ ፎርሙ ተመለስ</string>
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Extra Gum</string>
+
+    <!-- Menus -->
+    <string name="menu_language">አማርኛ</string>
+    <string name="menu_about">About</string>
+    <string name="ctx_change">Change photo</string>
+    <string name="ctx_remove">Remove photo</string>
+    <string name="popup_double">Add flavor twice</string>
+    <string name="popup_clear">Clear basket</string>
+    <string name="cab_title">%1$d selected</string>
+    <string name="cab_delete">Delete</string>
+
+    <!-- Form -->
+    <string name="label_photo">Custom wrapper photo</string>
+    <string name="btn_pick_old">Pick photo (old way)</string>
+    <string name="btn_pick_new">Pick photo (new way)</string>
+    <string name="hint_name">Full name</string>
+    <string name="hint_phone">Phone number</string>
+    <string name="label_flavor">Gum flavor</string>
+    <string name="label_pack">Pack size</string>
+    <string name="pack_5">5 pieces</string>
+    <string name="pack_10">10 pieces</string>
+    <string name="pack_20">20 pieces</string>
+    <string name="label_extras">Extras</string>
+    <string name="extra_sugar_free">Sugar-free</string>
+    <string name="extra_strong">Extra strong</string>
+    <string name="extra_gift">Gift wrap</string>
+    <string name="label_delivery">Home delivery</string>
+    <string name="btn_date">Choose delivery date</string>
+    <string name="date_none">No date chosen</string>
+    <string name="date_chosen">Delivery date: %1$s</string>
+    <string name="hint_notes">Notes</string>
+    <string name="label_basket">Order basket</string>
+    <string name="btn_add">Add flavor to basket</string>
+    <string name="basket_empty">Basket is empty</string>
+    <string name="basket_hint">Long-press an item to select and delete</string>
+    <string name="btn_submit">Submit order</string>
+    <string name="msg_name_required">Please enter your name</string>
+    <string name="toast_added">%1$s added to basket</string>
+    <string name="about_title">About Extra Gum</string>
+    <string name="about_msg">A chewing gum shop app for custom gum orders. MAD individual assignment.</string>
+    <string name="btn_ok">OK</string>
+
+    <string-array name="flavors">
+        <item>Mint</item>
+        <item>Strawberry</item>
+        <item>Watermelon</item>
+        <item>Bubble Gum</item>
+        <item>Coffee</item>
+        <item>Cinnamon</item>
+    </string-array>
+
+    <!-- Summary screen -->
+    <string name="summary_title">Order Summary</string>
+    <string name="summary_name">Name: %1$s</string>
+    <string name="summary_phone">Phone: %1$s</string>
+    <string name="summary_flavor">Flavor: %1$s</string>
+    <string name="summary_pack">Pack size: %1$d pieces</string>
+    <string name="summary_extras">Extras: %1$s</string>
+    <string name="summary_delivery">Home delivery: %1$s</string>
+    <string name="summary_date">Delivery date: %1$s</string>
+    <string name="summary_notes">Notes: %1$s</string>
+    <string name="summary_basket">Order basket:</string>
+    <string name="summary_no_photo">No photo selected</string>
+    <string name="value_yes">Yes</string>
+    <string name="value_no">No</string>
+    <string name="value_none">None</string>
+    <string name="btn_back">Back to form</string>
+</resources>
